@@ -1,0 +1,28 @@
+.sidebar{
+    flex: 0.3;
+    border-right: 1px solid var(--twitter-background);
+    min-height: 100vh;
+    /* min-width: 250px; */
+    /* max-width: 390px; */
+    margin-top: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 250px;
+}
+
+#twitter-image{
+    color:var(--twitter-color);
+    width:35px; 
+    height:35px; 
+    padding-left: 15px;
+
+}
+
+.sidebarButton{
+    background-color: var(--twitter-color) !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 1000 !important;
+    text-transform: inherit !important;
+    border-radius: 30pc !important;
+}

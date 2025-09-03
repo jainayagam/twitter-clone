@@ -1,0 +1,45 @@
+.widgets{
+    flex: 0.4; 
+    width: 350px;
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    
+}
+.widgets::-webkit-scrollbar{
+    display: none;
+}
+
+.widgets_input{
+    display: flex; 
+    align-items: center;
+    background-color: var(--twitter-background);
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 20px;
+}
+
+.widgets_input>input{
+    background-color: transparent;
+    border: none;
+    height: 20px;
+    font-size: large;
+}
+
+.widgets_searchIcon{
+    color: gray;
+}
+
+.widgets_widgetContainer{
+    padding: 10px;
+    margin-top:15px;
+    margin-left: 10px; 
+    border-radius: 20px;
+    background-color: #f5f8fa;
+}
+
+.widgets_widgetContainer>h2{
+    font-weight: 900;
+    font-size: 18px;
+}

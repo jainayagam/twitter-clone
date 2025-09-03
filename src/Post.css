@@ -1,0 +1,42 @@
+.post{
+    display: flex;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--twitter-background);
+    padding-bottom: 10px;
+}
+.post_body{
+    padding: 10px;
+    flex: 1;
+}
+
+.post_body >img{
+    border-radius: 20px;
+    width: 100%;
+
+}
+
+.post_header{
+    align-items: center;
+}
+
+.post_footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.post_badge{
+    color: black;
+    font-size: 18px !important;
+    margin-right: 4px;
+}
+
+.post_headerSpecial{
+    font-weight: 600;
+    font-size: 14px;
+    color: darkgrey;
+}
+
+.post_avatar{
+    padding: 10px;
+}
